@@ -1,0 +1,30 @@
+ok 1 - title waits for a new Enter edge
+ok 2 - right acceleration and 4 px/tick cap
+ok 3 - neutral braking, keyboard aliases and left wall
+ok 4 - first jump uses semi-implicit gravity and reaches a 148 px apex
+ok 5 - held jump cannot repeat, feet land on top on tick 56
+ok 6 - air jump retriggers, third press denied, landing resets
+ok 7 - coyote tick 7 still grants both jumps
+ok 8 - coyote tick 8 uses the one remaining air jump
+ok 9 - eight-tick input buffer includes press, expires before tick nine
+ok 10 - one-way underside never traps upward motion
+ok 11 - terminal fall speed and off-edge miss
+ok 12 - ordinary seal is worth 100 once even after backtracking
+ok 13 - pause stops physics, pickups and timer, P resumes
+ok 14 - fall costs one heart, 23 ticks later respawns at start
+ok 15 - checkpoint awards 200 and preserves collected seals on fall
+ok 16 - every fifth seal restores one heart below cap
+ok 17 - thorn contact, immunity through 95 subsequent ticks and expiry
+ok 18 - bee hitbox follows moving enemy
+ok 19 - horizontal and vertical carriers keep rider attached while idle
+ok 20 - walk only loses, end is stable, R resets all progress
+ok 21 - bot and draw are observational, no key injection via snapshot
+ok 22 - title to five deliveries via key edges only, within 5–15 min
+ok 23 - five distinct ordered layouts, exits and checkpoint spacing
+ok 24 - all seals reachable, no damage and score reconciles from design
+ok 25 - all shot tags seen and sampled draws within budgets
+ok 26 - independent replay matches end snapshot exactly
+ok 27 - win to title to fresh playable route
+{"passed":27,"total":27}
+
+exit_code=0

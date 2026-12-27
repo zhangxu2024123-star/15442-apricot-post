@@ -1,0 +1,32 @@
+Edge 159.0.4402.78
+timeEnd LoadScene db://assets/Main.scene: 5.968017578125 ms
+PASS Main scene opens at title
+PASS WebGL canvas native 1280x720
+GPU ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Ti SUPER (0x00002705) Direct3D11 vs_5_0 ps_5_0, D3D11)
+01_title.png {"phase": "title", "shot": "title", "stage": 1, "hp": 5, "score": 0, "ticks": 0, "x": 94, "y": 550, "vx": 0, "vy": 0, "ground": 0, "last": 0, "air": true, "checkpoint": 0, "seals": 0, "rare": 0, "local": 0, "deaths": 0, "inv": 0, "progress": 0, "renderCount": 1, "stepCount": 0}
+PASS Live Enter received in Cocos update
+PASS Direction input changes x
+PASS Vertical action changes height
+Unsafe route {'phase': 'lose', 'shot': 'lose', 'stage': 1, 'hp': 0, 'score': 100, 'ticks': 726, 'x': 582, 'y': 789, 'vx': 4, 'vy': 13, 'ground': -1, 'last': 0, 'air': True, 'checkpoint': 0, 'seals': 1, 'rare': 0, 'local': 1, 'deaths': 5, 'inv': 0, 'progress': 6, 'renderCount': 6, 'stepCount': 727}
+PASS No defense / unsafe movement loses
+02_lose.png {"phase": "lose", "shot": "lose", "stage": 1, "hp": 0, "score": 100, "ticks": 726, "x": 582, "y": 789, "vx": 4, "vy": 13, "ground": -1, "last": 0, "air": true, "checkpoint": 0, "seals": 1, "rare": 0, "local": 1, "deaths": 5, "inv": 0, "progress": 6, "renderCount": 6, "stepCount": 727}
+PASS Keyboard R resets defeat
+03_orchard.png {"phase": "play", "shot": "orchard", "stage": 1, "hp": 5, "score": 100, "ticks": 89, "x": 438, "y": 477, "vx": 4, "vy": -7.76, "ground": -1, "last": 0, "air": true, "checkpoint": 0, "seals": 1, "rare": 0, "local": 1, "deaths": 0, "inv": 0, "progress": 4, "renderCount": 9, "stepCount": 819}
+04_double.png {"phase": "play", "shot": "double", "stage": 1, "hp": 5, "score": 1000, "ticks": 847, "x": 2542, "y": 346, "vx": 4, "vy": -9.77, "ground": -1, "last": 5, "air": false, "checkpoint": 5, "seals": 6, "rare": 1, "local": 6, "deaths": 0, "inv": 0, "progress": 32, "renderCount": 13, "stepCount": 1577}
+05_letter.png {"phase": "mail", "shot": "letter", "stage": 1, "hp": 5, "score": 4000, "ticks": 2603, "x": 7631, "y": 514, "vx": 4, "vy": 0, "ground": 16, "last": 16, "air": true, "checkpoint": 10, "seals": 18, "rare": 4, "local": 18, "deaths": 0, "inv": 0, "progress": 100, "renderCount": 20, "stepCount": 3333}
+06_ferry.png {"phase": "play", "shot": "ferry", "stage": 2, "hp": 5, "score": 4300, "ticks": 2920, "x": 1054, "y": 460, "vx": 1.6, "vy": 0, "ground": 2, "last": 2, "air": true, "checkpoint": 0, "seals": 21, "rare": 4, "local": 3, "deaths": 0, "inv": 0, "progress": 9, "renderCount": 24, "stepCount": 3792}
+07_bees.png {"phase": "play", "shot": "bees", "stage": 3, "hp": 5, "score": 9200, "ticks": 6309, "x": 1125, "y": 423, "vx": 4, "vy": -8.14, "ground": -1, "last": 2, "air": true, "checkpoint": 0, "seals": 44, "rare": 9, "local": 3, "deaths": 0, "inv": 0, "progress": 8, "renderCount": 38, "stepCount": 7323}
+08_lift.png {"phase": "play", "shot": "lift", "stage": 4, "hp": 5, "score": 16000, "ticks": 10490, "x": 1059, "y": 467, "vx": 0, "vy": 0, "ground": 2, "last": 2, "air": true, "checkpoint": 0, "seals": 76, "rare": 19, "local": 3, "deaths": 0, "inv": 0, "progress": 7, "renderCount": 53, "stepCount": 11646}
+09_sunset.png {"phase": "play", "shot": "sunset", "stage": 5, "hp": 5, "score": 29900, "ticks": 20024, "x": 16218, "y": 359, "vx": 4, "vy": -4.34, "ground": -1, "last": 33, "air": true, "checkpoint": 30, "seals": 147, "rare": 39, "local": 41, "deaths": 0, "inv": 0, "progress": 97, "renderCount": 95, "stepCount": 21322}
+10_win.png {"phase": "win", "shot": "win", "stage": 5, "hp": 5, "score": 30900, "ticks": 20139, "x": 16592, "y": 408, "vx": 4, "vy": 0, "ground": 34, "last": 34, "air": true, "checkpoint": 30, "seals": 147, "rare": 39, "local": 41, "deaths": 0, "inv": 0, "progress": 100, "renderCount": 97, "stepCount": 21437}
+Playwright key transitions 1285 batches 1285
+PASS Keyboard replay has sustained interaction
+PASS Automatic input route wins
+PASS Scoring is positive
+PASS All five stages and 5 min simulated play
+PASS Keyboard R resets victory
+PASS Distinct nonempty screenshot set
+PASS No browser errors
+{"passed": 14, "total": 14}
+
+exit_code=0

@@ -1,0 +1,343 @@
+{
+  "checks": [
+    {
+      "test": "Main scene opens at title",
+      "ok": true
+    },
+    {
+      "test": "WebGL canvas native 1280x720",
+      "ok": true
+    },
+    {
+      "test": "Live Enter received in Cocos update",
+      "ok": true
+    },
+    {
+      "test": "Direction input changes x",
+      "ok": true
+    },
+    {
+      "test": "Vertical action changes height",
+      "ok": true
+    },
+    {
+      "test": "No defense / unsafe movement loses",
+      "ok": true
+    },
+    {
+      "test": "Keyboard R resets defeat",
+      "ok": true
+    },
+    {
+      "test": "Keyboard replay has sustained interaction",
+      "ok": true
+    },
+    {
+      "test": "Automatic input route wins",
+      "ok": true
+    },
+    {
+      "test": "Scoring is positive",
+      "ok": true
+    },
+    {
+      "test": "All five stages and 5 min simulated play",
+      "ok": true
+    },
+    {
+      "test": "Keyboard R resets victory",
+      "ok": true
+    },
+    {
+      "test": "Distinct nonempty screenshot set",
+      "ok": true
+    },
+    {
+      "test": "No browser errors",
+      "ok": true
+    }
+  ],
+  "screens": [
+    {
+      "file": "01_title.png",
+      "state": {
+        "phase": "title",
+        "shot": "title",
+        "stage": 1,
+        "hp": 5,
+        "score": 0,
+        "ticks": 0,
+        "x": 94,
+        "y": 550,
+        "vx": 0,
+        "vy": 0,
+        "ground": 0,
+        "last": 0,
+        "air": true,
+        "checkpoint": 0,
+        "seals": 0,
+        "rare": 0,
+        "local": 0,
+        "deaths": 0,
+        "inv": 0,
+        "progress": 0,
+        "renderCount": 1,
+        "stepCount": 0
+      },
+      "sha256": "d89ae5245ea74eaa1ff6c3646e6a3b30ae37a0da325de3812ba92cbd1e5d1b24"
+    },
+    {
+      "file": "02_lose.png",
+      "state": {
+        "phase": "lose",
+        "shot": "lose",
+        "stage": 1,
+        "hp": 0,
+        "score": 100,
+        "ticks": 726,
+        "x": 582,
+        "y": 789,
+        "vx": 4,
+        "vy": 13,
+        "ground": -1,
+        "last": 0,
+        "air": true,
+        "checkpoint": 0,
+        "seals": 1,
+        "rare": 0,
+        "local": 1,
+        "deaths": 5,
+        "inv": 0,
+        "progress": 6,
+        "renderCount": 6,
+        "stepCount": 727
+      },
+      "sha256": "f3ac191811e87ea1e235b155e7edf15c5b461af5a8751fc2487b2a83c95ec0b8"
+    },
+    {
+      "file": "03_orchard.png",
+      "state": {
+        "phase": "play",
+        "shot": "orchard",
+        "stage": 1,
+        "hp": 5,
+        "score": 100,
+        "ticks": 89,
+        "x": 438,
+        "y": 477,
+        "vx": 4,
+        "vy": -7.76,
+        "ground": -1,
+        "last": 0,
+        "air": true,
+        "checkpoint": 0,
+        "seals": 1,
+        "rare": 0,
+        "local": 1,
+        "deaths": 0,
+        "inv": 0,
+        "progress": 4,
+        "renderCount": 9,
+        "stepCount": 819
+      },
+      "sha256": "77e0944d0e487ccb42d772a7f9c0b3d0a0c5be02cdbaa269d182bb02992531ce"
+    },
+    {
+      "file": "04_double.png",
+      "state": {
+        "phase": "play",
+        "shot": "double",
+        "stage": 1,
+        "hp": 5,
+        "score": 1000,
+        "ticks": 847,
+        "x": 2542,
+        "y": 346,
+        "vx": 4,
+        "vy": -9.77,
+        "ground": -1,
+        "last": 5,
+        "air": false,
+        "checkpoint": 5,
+        "seals": 6,
+        "rare": 1,
+        "local": 6,
+        "deaths": 0,
+        "inv": 0,
+        "progress": 32,
+        "renderCount": 13,
+        "stepCount": 1577
+      },
+      "sha256": "e178f00f0b326b8dc9002424a7c8c4e13fd996169c3f08ffc50cfbeb1d6a3e21"
+    },
+    {
+      "file": "05_letter.png",
+      "state": {
+        "phase": "mail",
+        "shot": "letter",
+        "stage": 1,
+        "hp": 5,
+        "score": 4000,
+        "ticks": 2603,
+        "x": 7631,
+        "y": 514,
+        "vx": 4,
+        "vy": 0,
+        "ground": 16,
+        "last": 16,
+        "air": true,
+        "checkpoint": 10,
+        "seals": 18,
+        "rare": 4,
+        "local": 18,
+        "deaths": 0,
+        "inv": 0,
+        "progress": 100,
+        "renderCount": 20,
+        "stepCount": 3333
+      },
+      "sha256": "3d19bdd3ca974adb8855d988de062e6897ef076982d195644834060f45e6e606"
+    },
+    {
+      "file": "06_ferry.png",
+      "state": {
+        "phase": "play",
+        "shot": "ferry",
+        "stage": 2,
+        "hp": 5,
+        "score": 4300,
+        "ticks": 2920,
+        "x": 1054,
+        "y": 460,
+        "vx": 1.6,
+        "vy": 0,
+        "ground": 2,
+        "last": 2,
+        "air": true,
+        "checkpoint": 0,
+        "seals": 21,
+        "rare": 4,
+        "local": 3,
+        "deaths": 0,
+        "inv": 0,
+        "progress": 9,
+        "renderCount": 24,
+        "stepCount": 3792
+      },
+      "sha256": "ae6d0aa9659ddef803fbf817a256a12fedbaf275484d560486f152a89a4d6be8"
+    },
+    {
+      "file": "07_bees.png",
+      "state": {
+        "phase": "play",
+        "shot": "bees",
+        "stage": 3,
+        "hp": 5,
+        "score": 9200,
+        "ticks": 6309,
+        "x": 1125,
+        "y": 423,
+        "vx": 4,
+        "vy": -8.14,
+        "ground": -1,
+        "last": 2,
+        "air": true,
+        "checkpoint": 0,
+        "seals": 44,
+        "rare": 9,
+        "local": 3,
+        "deaths": 0,
+        "inv": 0,
+        "progress": 8,
+        "renderCount": 38,
+        "stepCount": 7323
+      },
+      "sha256": "0d020bb7e4db63cf6bd1319009ac50c88035a03c951fd7ff83fd2bbf2bcceadd"
+    },
+    {
+      "file": "08_lift.png",
+      "state": {
+        "phase": "play",
+        "shot": "lift",
+        "stage": 4,
+        "hp": 5,
+        "score": 16000,
+        "ticks": 10490,
+        "x": 1059,
+        "y": 467,
+        "vx": 0,
+        "vy": 0,
+        "ground": 2,
+        "last": 2,
+        "air": true,
+        "checkpoint": 0,
+        "seals": 76,
+        "rare": 19,
+        "local": 3,
+        "deaths": 0,
+        "inv": 0,
+        "progress": 7,
+        "renderCount": 53,
+        "stepCount": 11646
+      },
+      "sha256": "23c25a4dea432b0e8277ab5c3b790d2354d67770bbe54b2102c005d5476fb162"
+    },
+    {
+      "file": "09_sunset.png",
+      "state": {
+        "phase": "play",
+        "shot": "sunset",
+        "stage": 5,
+        "hp": 5,
+        "score": 29900,
+        "ticks": 20024,
+        "x": 16218,
+        "y": 359,
+        "vx": 4,
+        "vy": -4.34,
+        "ground": -1,
+        "last": 33,
+        "air": true,
+        "checkpoint": 30,
+        "seals": 147,
+        "rare": 39,
+        "local": 41,
+        "deaths": 0,
+        "inv": 0,
+        "progress": 97,
+        "renderCount": 95,
+        "stepCount": 21322
+      },
+      "sha256": "ef96a5af40e4591ba8fbe25291f992b0472c09e9930efd09f5754be10ddfb8d3"
+    },
+    {
+      "file": "10_win.png",
+      "state": {
+        "phase": "win",
+        "shot": "win",
+        "stage": 5,
+        "hp": 5,
+        "score": 30900,
+        "ticks": 20139,
+        "x": 16592,
+        "y": 408,
+        "vx": 4,
+        "vy": 0,
+        "ground": 34,
+        "last": 34,
+        "air": true,
+        "checkpoint": 30,
+        "seals": 147,
+        "rare": 39,
+        "local": 41,
+        "deaths": 0,
+        "inv": 0,
+        "progress": 100,
+        "renderCount": 97,
+        "stepCount": 21437
+      },
+      "sha256": "51363e14f87d0fc61da367935fc60070aa63aeae681bd777299f25c108fce16b"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,760 @@
+{
+  "hz": 60,
+  "cap": 42000,
+  "rows": [
+    {
+      "strategy": "route",
+      "seed": 0,
+      "phase": "win",
+      "stage": 5,
+      "frames": 20708,
+      "ticks": 20139,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 0,
+      "shots": {
+        "title": 0,
+        "orchard": 90,
+        "double": 848,
+        "letter": 2604,
+        "ferry": 3063,
+        "bees": 6594,
+        "lift": 10917,
+        "sunset": 20593,
+        "win": 20708
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "frame": 0
+        },
+        {
+          "stage": 2,
+          "frame": 2746
+        },
+        {
+          "stage": 3,
+          "frame": 6254
+        },
+        {
+          "stage": 4,
+          "frame": 10606
+        },
+        {
+          "stage": 5,
+          "frame": 15211
+        }
+      ],
+      "firstStageInputs": [
+        [
+          0,
+          "Enter"
+        ],
+        [
+          1,
+          "ArrowRight"
+        ],
+        [
+          82,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          83,
+          "ArrowRight"
+        ],
+        [
+          110,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          111,
+          "ArrowRight"
+        ],
+        [
+          124
+        ],
+        [
+          173,
+          "ArrowRight"
+        ],
+        [
+          232,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          233,
+          "ArrowRight"
+        ],
+        [
+          260,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          261,
+          "ArrowRight"
+        ],
+        [
+          278
+        ],
+        [
+          283,
+          "ArrowLeft"
+        ],
+        [
+          288
+        ],
+        [
+          289,
+          "ArrowLeft"
+        ],
+        [
+          290
+        ],
+        [
+          322,
+          "ArrowRight"
+        ],
+        [
+          376,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          377,
+          "ArrowRight"
+        ],
+        [
+          404,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          405,
+          "ArrowRight"
+        ],
+        [
+          422
+        ],
+        [
+          473,
+          "ArrowRight"
+        ],
+        [
+          523,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          524,
+          "ArrowRight"
+        ],
+        [
+          551,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          552,
+          "ArrowRight"
+        ],
+        [
+          573
+        ],
+        [
+          612,
+          "ArrowRight"
+        ],
+        [
+          657,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          658,
+          "ArrowRight"
+        ],
+        [
+          685,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          686,
+          "ArrowRight"
+        ],
+        [
+          704
+        ],
+        [
+          752,
+          "ArrowRight"
+        ],
+        [
+          819,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          820,
+          "ArrowRight"
+        ],
+        [
+          847,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          848,
+          "ArrowRight"
+        ],
+        [
+          878
+        ],
+        [
+          883,
+          "ArrowLeft"
+        ],
+        [
+          889
+        ],
+        [
+          907,
+          "ArrowRight"
+        ],
+        [
+          961,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          962,
+          "ArrowRight"
+        ],
+        [
+          989,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          990,
+          "ArrowRight"
+        ],
+        [
+          1018
+        ],
+        [
+          1023,
+          "ArrowLeft"
+        ],
+        [
+          1029
+        ],
+        [
+          1059,
+          "ArrowRight"
+        ],
+        [
+          1109,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1110,
+          "ArrowRight"
+        ],
+        [
+          1137,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1138,
+          "ArrowRight"
+        ],
+        [
+          1160
+        ],
+        [
+          1166,
+          "ArrowLeft"
+        ],
+        [
+          1169
+        ],
+        [
+          1204,
+          "ArrowRight"
+        ],
+        [
+          1222,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1223,
+          "ArrowRight"
+        ],
+        [
+          1250,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1251,
+          "ArrowRight"
+        ],
+        [
+          1291
+        ],
+        [
+          1315,
+          "ArrowRight"
+        ],
+        [
+          1343,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1344,
+          "ArrowRight"
+        ],
+        [
+          1371,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1372,
+          "ArrowRight"
+        ],
+        [
+          1390
+        ],
+        [
+          1394,
+          "ArrowLeft"
+        ],
+        [
+          1402
+        ],
+        [
+          1431,
+          "ArrowRight"
+        ],
+        [
+          1490,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1491,
+          "ArrowRight"
+        ],
+        [
+          1518,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1519,
+          "ArrowRight"
+        ],
+        [
+          1540
+        ],
+        [
+          1545,
+          "ArrowLeft"
+        ],
+        [
+          1551
+        ],
+        [
+          1587,
+          "ArrowRight"
+        ],
+        [
+          1654,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1655,
+          "ArrowRight"
+        ],
+        [
+          1682,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1683,
+          "ArrowRight"
+        ],
+        [
+          1707
+        ],
+        [
+          1742,
+          "ArrowRight"
+        ],
+        [
+          1792,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1793,
+          "ArrowRight"
+        ],
+        [
+          1820,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1821,
+          "ArrowRight"
+        ],
+        [
+          1851
+        ],
+        [
+          1855,
+          "ArrowLeft"
+        ],
+        [
+          1863
+        ],
+        [
+          1881,
+          "ArrowRight"
+        ],
+        [
+          1926,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1927,
+          "ArrowRight"
+        ],
+        [
+          1954,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          1955,
+          "ArrowRight"
+        ],
+        [
+          1982
+        ],
+        [
+          2025,
+          "ArrowRight"
+        ],
+        [
+          2084,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          2085,
+          "ArrowRight"
+        ],
+        [
+          2112,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          2113,
+          "ArrowRight"
+        ],
+        [
+          2134
+        ],
+        [
+          2181,
+          "ArrowRight"
+        ],
+        [
+          2199,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          2200,
+          "ArrowRight"
+        ],
+        [
+          2227,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          2228,
+          "ArrowRight"
+        ],
+        [
+          2268
+        ],
+        [
+          2292,
+          "ArrowRight"
+        ],
+        [
+          2320,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          2321,
+          "ArrowRight"
+        ],
+        [
+          2348,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          2349,
+          "ArrowRight"
+        ],
+        [
+          2381
+        ],
+        [
+          2410,
+          "ArrowRight"
+        ],
+        [
+          2460,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          2461,
+          "ArrowRight"
+        ],
+        [
+          2488,
+          "Space",
+          "ArrowRight"
+        ],
+        [
+          2489,
+          "ArrowRight"
+        ],
+        [
+          2514
+        ],
+        [
+          2519,
+          "ArrowLeft"
+        ],
+        [
+          2525
+        ],
+        [
+          2558,
+          "ArrowRight"
+        ],
+        [
+          2604
+        ]
+      ]
+    },
+    {
+      "strategy": "walk",
+      "seed": 0,
+      "phase": "lose",
+      "stage": 1,
+      "frames": 718,
+      "ticks": 717,
+      "score": 100,
+      "hp": 0,
+      "seals": 1,
+      "rare": 0,
+      "deaths": 5
+    },
+    {
+      "strategy": "single",
+      "seed": 0,
+      "phase": "lose",
+      "stage": 1,
+      "frames": 2663,
+      "ticks": 2662,
+      "score": 1600,
+      "hp": 0,
+      "seals": 10,
+      "rare": 2,
+      "deaths": 5
+    },
+    {
+      "strategy": "observe",
+      "seed": 17,
+      "phase": "win",
+      "stage": 5,
+      "frames": 24805,
+      "ticks": 24236,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 0
+    },
+    {
+      "strategy": "observe",
+      "seed": 42,
+      "phase": "win",
+      "stage": 5,
+      "frames": 25519,
+      "ticks": 24950,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 1
+    },
+    {
+      "strategy": "observe",
+      "seed": 93,
+      "phase": "win",
+      "stage": 5,
+      "frames": 26277,
+      "ticks": 25708,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 2
+    },
+    {
+      "strategy": "observe",
+      "seed": 15442,
+      "phase": "win",
+      "stage": 5,
+      "frames": 24832,
+      "ticks": 24263,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 0
+    },
+    {
+      "strategy": "observe",
+      "seed": 2026,
+      "phase": "win",
+      "stage": 5,
+      "frames": 24839,
+      "ticks": 24270,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 0
+    },
+    {
+      "strategy": "observe",
+      "seed": 811,
+      "phase": "win",
+      "stage": 5,
+      "frames": 25469,
+      "ticks": 24900,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 0
+    },
+    {
+      "strategy": "late",
+      "seed": 17,
+      "phase": "win",
+      "stage": 5,
+      "frames": 26320,
+      "ticks": 25751,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 2
+    },
+    {
+      "strategy": "late",
+      "seed": 42,
+      "phase": "win",
+      "stage": 5,
+      "frames": 25719,
+      "ticks": 25150,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 0
+    },
+    {
+      "strategy": "late",
+      "seed": 93,
+      "phase": "win",
+      "stage": 5,
+      "frames": 25741,
+      "ticks": 25172,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 0
+    },
+    {
+      "strategy": "late",
+      "seed": 15442,
+      "phase": "win",
+      "stage": 5,
+      "frames": 25471,
+      "ticks": 24902,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 0
+    },
+    {
+      "strategy": "late",
+      "seed": 2026,
+      "phase": "win",
+      "stage": 5,
+      "frames": 26208,
+      "ticks": 25639,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 1
+    },
+    {
+      "strategy": "late",
+      "seed": 811,
+      "phase": "win",
+      "stage": 5,
+      "frames": 27615,
+      "ticks": 27046,
+      "score": 30900,
+      "hp": 5,
+      "seals": 147,
+      "rare": 39,
+      "deaths": 2
+    }
+  ]
+}

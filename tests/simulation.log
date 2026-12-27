@@ -1,0 +1,17 @@
+{"strategy":"route","seed":0,"phase":"win","stage":5,"frames":20708,"ticks":20139,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":0}
+{"strategy":"walk","seed":0,"phase":"lose","stage":1,"frames":718,"ticks":717,"score":100,"hp":0,"seals":1,"rare":0,"deaths":5}
+{"strategy":"single","seed":0,"phase":"lose","stage":1,"frames":2663,"ticks":2662,"score":1600,"hp":0,"seals":10,"rare":2,"deaths":5}
+{"strategy":"observe","seed":17,"phase":"win","stage":5,"frames":24805,"ticks":24236,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":0}
+{"strategy":"observe","seed":42,"phase":"win","stage":5,"frames":25519,"ticks":24950,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":1}
+{"strategy":"observe","seed":93,"phase":"win","stage":5,"frames":26277,"ticks":25708,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":2}
+{"strategy":"observe","seed":15442,"phase":"win","stage":5,"frames":24832,"ticks":24263,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":0}
+{"strategy":"observe","seed":2026,"phase":"win","stage":5,"frames":24839,"ticks":24270,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":0}
+{"strategy":"observe","seed":811,"phase":"win","stage":5,"frames":25469,"ticks":24900,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":0}
+{"strategy":"late","seed":17,"phase":"win","stage":5,"frames":26320,"ticks":25751,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":2}
+{"strategy":"late","seed":42,"phase":"win","stage":5,"frames":25719,"ticks":25150,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":0}
+{"strategy":"late","seed":93,"phase":"win","stage":5,"frames":25741,"ticks":25172,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":0}
+{"strategy":"late","seed":15442,"phase":"win","stage":5,"frames":25471,"ticks":24902,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":0}
+{"strategy":"late","seed":2026,"phase":"win","stage":5,"frames":26208,"ticks":25639,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":1}
+{"strategy":"late","seed":811,"phase":"win","stage":5,"frames":27615,"ticks":27046,"score":30900,"hp":5,"seals":147,"rare":39,"deaths":2}
+
+exit_code=0
